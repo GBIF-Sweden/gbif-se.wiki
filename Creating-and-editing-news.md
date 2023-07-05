@@ -7,7 +7,7 @@ A news page has two parts: a section of meta data and the main text.
 The meta data that can be specified is:
 - **title** - The page title also used in listings on the start page and news index page
 - **date** - The publish date 
-- **image** - Optional image used on the news page and in listings. This is the name of image file. It will also need to be [uploaded to *uploads/news*]()
+- **image** - Optional image used on the news page and in listings. This is the name of image file. It will also need to be [uploaded to *uploads/news*](Working-with-Codespaces#uploading-images)
 - **description** - Optional short summary used as preamble on the news page and in listings
 
 The main text is written in [markdown](https://www.markdownguide.org/basic-syntax/). It is only displayed on the news page itself.
@@ -67,3 +67,5 @@ Main text
 It is possible to press ENTER on all questions when running the script. This will create a news page with default values.
 
 > **NOTE!** The script will also use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done by right-clicking on the file in the project view and then selecting *Rename...*. Also note that some characters (like :?!/\\) are not allowed in filenames but you can still have them in the meta data title.
+
+## Publishing changes
