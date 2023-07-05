@@ -1,2 +1,69 @@
+News pages can be found in the *_news* folder within the project. Images for news can be found in the *uploads/news* folder.
+
+![](images/news-locations.png)
+
+A news page has two parts: a section of meta data and the main text. 
+
+The meta data that can be specified is:
+- **title** - the page title also used in listings on the start page and news index page
+- **date** - the publish date 
+- **image** - optional image used on the news page and in listings
+- **description** - optional short summary used as preabmle on the news page and in listings
+
+The main text is written in markdown. It is only displayed on the news page itself.
+
+Example of a news page:
+
+```
+---
+title: "Guide on how to publish DNA-derived data on marine life"
+date: 2023-06-07
+image: DNA-cover-1024x560.jpg
+description: "There is now an updated version of a guide to publishing sequence-based data. It is a practical guide for holders of genomic and metagenomic information, to include recommendations for sharing occurrence records based on DNA-based studies of the world’s oceans and seas."
+---
+
+This guide will teach you the principles and approaches of exposing “sequences with dates and coordinates” in the context of broader biodiversity data. The guide covers choices of particular schemas and terms, common pitfalls and good practice, without going into platform-specific details. It will [...] 
+```
+
 ## Create a new news page
-## Edit existing news
+
+To create a new news page run the following command from the terminal:
+
+```
+make news
+```
+
+The script will ask for some of the meta data and create a new page where you can continue to enter the main text. It is also possible to edit the meta data.
+
+Running the script looks like this:
+
+```
+mats@xps-13:~/src/GBIF-Sweden/gbif-se (develop *)$ make news
+
+== Creating a new news page
+
+Enter publishing date (format YYYY-MM-DD, press ENTER for today's date): 2023-07-05
+Enter title: Breaking news
+Enter image filename (press ENTER for default image): breaking-news.jpg
+
+News page created: _news/2023-07-05-Breaking news.md
+
+mats@xps-13:~/src/GBIF-Sweden/gbif-se (develop *)$
+```
+
+It will create a news looking like this. 
+
+```
+---
+title: "Breaking news"
+date: 2023-07-05
+image: breaking-news.jpg
+description: "Short intro text"
+---
+
+Main text
+```
+
+It is possible to press ENTER on all questions when running the script. This will create a news page with default values.
+
+**NOTE!** The script will also use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done be right-clicking on the file in the project view and then selecting *Rename...*
