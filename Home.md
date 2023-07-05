@@ -1,2 +1,2 @@
-- [Working with Codespaces](codespaces)
-- [Creating and editing news](news)
+- [Working with Codespaces](Working-with-Codespaces)
+- [Creating and editing news](Creating-and-editing-news)
