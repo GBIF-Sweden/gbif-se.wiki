@@ -5,12 +5,12 @@ News pages can be found in the *_news* folder within the project. Images for new
 A news page has two parts: a section of meta data and the main text. 
 
 The meta data that can be specified is:
-- **title** - the page title also used in listings on the start page and news index page
-- **date** - the publish date 
-- **image** - optional image used on the news page and in listings
-- **description** - optional short summary used as preabmle on the news page and in listings
+- **title** - The page title also used in listings on the start page and news index page
+- **date** - The publish date 
+- **image** - Optional image used on the news page and in listings. This is the name of image file. It will also need to be [uploaded to *uploads/news*]()
+- **description** - Optional short summary used as preamble on the news page and in listings
 
-The main text is written in markdown. It is only displayed on the news page itself.
+The main text is written in [markdown](https://www.markdownguide.org/basic-syntax/). It is only displayed on the news page itself.
 
 Example of a news page:
 
@@ -38,7 +38,7 @@ The script will ask for some of the meta data and create a new page where you ca
 Running the script looks like this:
 
 ```
-mats@xps-13:~/src/GBIF-Sweden/gbif-se (develop *)$ make news
+@matsbov ➜ /workspaces/gbif-se (main) $ make news
 
 == Creating a new news page
 
@@ -48,10 +48,10 @@ Enter image filename (press ENTER for default image): breaking-news.jpg
 
 News page created: _news/2023-07-05-Breaking news.md
 
-mats@xps-13:~/src/GBIF-Sweden/gbif-se (develop *)$
+@matsbov ➜ /workspaces/gbif-se (main) $
 ```
 
-It will create a news looking like this. 
+It will create a news looking like this:
 
 ```
 ---
@@ -66,4 +66,4 @@ Main text
 
 It is possible to press ENTER on all questions when running the script. This will create a news page with default values.
 
-**NOTE!** The script will also use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done be right-clicking on the file in the project view and then selecting *Rename...*
+> **NOTE!** The script will also use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done by right-clicking on the file in the project view and then selecting *Rename...*. Also note that some characters (like :?!/\\) are not allowed in filenames but you can still have them in the meta data title.
