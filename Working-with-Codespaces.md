@@ -1,6 +1,8 @@
 A codespace is a development environment hosted in the cloud.
 
-## Create a new codespace
+## The codespace lifecycle
+
+### Create a new codespace
 
 Follow these steps to start a new codespace:
 
@@ -12,9 +14,13 @@ Follow these steps to start a new codespace:
 
 This opens a new browser window for the codespace. The creation process will take up to five minutes.
 
-When the process is finished you'll see a popup in the bottom right corner. Click on **Open in browser** to open a new browser tab where you can preview the site running in your codespace. In case you miss the popup (it goes away after a while) see below for how to [open the preview window](#opening-the-preview-window).
+When the process is finished you'll see a popup in the bottom right corner. Click on **Open in Browser** to open a new browser tab where you can preview the site running in your codespace. 
 
-## Stopping a codespace
+![](images/open-in-browser.png)
+
+In case you miss the popup (it goes away after a while) see below for how to [open the preview window](#opening-the-preview-window).
+
+### Stopping a codespace
 
 - Navigate to the "Your Codespaces" page at https://github.com/codespaces (or click your avatar in the top right corner of a Github page and then select **Your codespaces**).
 - To the right of the codespace you want to stop, click the ellipsis (...).
@@ -26,7 +32,7 @@ Everything is saved when the codespace is stopped. So when you start it again ev
 
 A stopped codespace that has not been used for 30 days will be deleted and any uncommitted changes will be lost.
 
-## Start an existing codespace
+### Start an existing codespace
 
 - Go to the project page: https://github.com/GBIF-Sweden/gbif-se
 - Click on **Code** and then select the **Codespaces** tab.
@@ -47,7 +53,7 @@ The most important parts of the codespace view are the following:
 - Terminal
 - Ports
 
-[Bild]
+![Codespace view](images/codespace-view.png)
 
 ## Common tasks
 
@@ -55,7 +61,11 @@ The most important parts of the codespace view are the following:
 
 In the preview window you can see the site running in the codespace. Any changes you make can be seen here if you reload the page. To open the preview window go to the **Ports** tab, right-click on port **4000** and select **Open in Browser**.
 
-### Syncing changes with repository
+### Pulling changes from the repository
+
+When you start a previously created codespace it's a good to start with pulling changes from the repository as this may have been updated by other persons. 
+
+This is done in the **Source Code** view. Click on the ellipsis (...) in the top right corner of the **Source Code** view and select **Pull**.
 
 ### Editing files
 
@@ -63,7 +73,15 @@ The **Project Explorer** displays all the files in the project. To edit a file n
 
 ### Uploading images
 
-To upload an image (or any other file) from your local computer right-click on the folder (in **Project Explorer**) where you want it and select **Upload...**. Uploaded files are usually placed in the *uploads* folder or one of its subfolders. Images for news pages should go into *uploads/news*.
+To upload an image (or any other file) from your local computer right-click on the folder (in **Project Explorer**) where you want it and select **Upload...**. Uploaded files are usually placed in the *uploads* folder or one of its subfolders. Images for news pages should go into *uploads/news*. 
+
+### Publishing changes
+
+When your finished with your editing you should commit and push your changes to the repository. 
+
+This is done in the **Source Code** view. This view lists all the files that you have changed or added.
+
+To commit and push all your changes, first enter a short message describing you changes in the **Message** input box. Then click the **Commit** button. You may get a popup asking if you would "like to stage all your changes and commit them directly?". Click **Yes** (or **Always** to stop getting the question). After this the Commit button changes name to **Sync Changes**. When you click that button your changes will be pushed to the repository. They will then be published on the production site within 30 minutes.
 
 ### Running commands
 
@@ -71,6 +89,14 @@ You run commands in the **Terminal** tab. For example `make news` when creating 
 
 ## Problem solving
 
-make restart
+If the site doesn't appear in the preview window or if it doesn't display the changes you make there are a couple of things you can try. First, try this command in the terminal:
 
+```
+make restart
+```
+
+If that doesn't work, try this one (it takes a couple of minutes):
+
+```
 make rebuild
+```
