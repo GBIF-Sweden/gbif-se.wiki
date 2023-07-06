@@ -12,9 +12,9 @@ Follow these steps to start a new codespace:
 
 ![Create codespace](images/create-codespace.png)
 
-This opens a new browser window for the codespace. The creation process will take up to five minutes.
+This opens a new browser window for the codespace. The creation process takes up to five minutes.
 
-When the process is finished you'll see a popup in the bottom right corner. Click on **Open in Browser** to open a new browser tab where you can preview the site running in your codespace. 
+When the process is finished you'll see a popup in the bottom right corner. Click on **Open in Browser** to open a new browser tab where you can preview the site running in your codespace.  If you see an error on the new page, wait a few seconds and then reload the page.
 
 ![](images/open-in-browser.png)
 
@@ -59,13 +59,15 @@ The most important parts of the codespace view are the following:
 
 ### Opening the preview window
 
-In the preview window you can see the site running in the codespace. Any changes you make can be seen here if you reload the page. To open the preview window go to the **Ports** tab, right-click on port **4000** and select **Open in Browser**.
+In the preview window you can preview the site that is running in the codespace. Any changes you make can be seen here if you reload the page. To open the preview window go to the **Ports** tab, right-click on port **4000** and select **Open in Browser**. If you see an error on the new page, wait a few seconds and then reload the page.
 
 ### Pulling changes from the repository
 
-When you start a previously created codespace it's a good to start with pulling changes from the repository as this may have been updated by other persons. 
+When you start a previously created codespace it's good to start with pulling changes from the repository as this may have been updated by other persons. 
 
-This is done in the **Source Code** view. Click on the ellipsis (...) in the top right corner of the **Source Code** view and select **Pull**.
+This is done in the **Source Control** view. Click on the ellipsis (...) in the top right corner of the **Source Control** view and select **Pull**.
+
+![Pulling latest changes](images/pull.png)
 
 ### Editing files
 
@@ -77,11 +79,15 @@ To upload an image (or any other file) from your local computer right-click on t
 
 ### Publishing changes
 
-When your finished with your editing you should commit and push your changes to the repository. 
+When you're finished editing you should commit and push your changes to the repository. 
 
-This is done in the **Source Code** view. This view lists all the files that you have changed or added.
+This is done in the **Source Control** view. This view lists all the files that you have changed or added.
 
-To commit and push all your changes, first enter a short message describing you changes in the **Message** input box. Then click the **Commit** button. You may get a popup asking if you would "like to stage all your changes and commit them directly?". Click **Yes** (or **Always** to stop getting the question). After this the Commit button changes name to **Sync Changes**. When you click that button your changes will be pushed to the repository. They will then be published on the production site within 30 minutes.
+To commit and push all your changes, first enter a short message describing you changes in the **Message** input box. Then click the **Commit** button. You may get a popup asking if you would "like to stage all your changes and commit them directly?". Click **Yes** (or **Always** to stop getting the question). 
+
+![Push changes](images/push.png)
+
+After this the Commit button changes name to **Sync Changes**. When you click that button your changes will be pushed to the repository. They will then be published on the production site within 30 minutes.
 
 ### Running commands
 
@@ -89,7 +95,7 @@ You run commands in the **Terminal** tab. For example `make news` when creating 
 
 ## Problem solving
 
-If the site doesn't appear in the preview window or if it doesn't display the changes you make there are a couple of things you can try. First, try this command in the terminal:
+If the site doesn't show properly in the preview window or if it doesn't display the changes you make there are a couple of things you can try. First, try this command in the terminal:
 
 ```
 make restart

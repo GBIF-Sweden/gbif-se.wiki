@@ -4,10 +4,10 @@ News pages can be found in the *_news* folder within the project. Images for new
 
 A news page has two parts: a section of meta data and the main text. 
 
-The meta data that can be specified is:
+The meta data properties that can be specified are:
 - **title** - The page title also used in listings on the start page and news index page
 - **date** - The publish date 
-- **image** - Optional image used on the news page and in listings. This is the name of image file. It will also need to be [uploaded to *uploads/news*](Working-with-Codespaces#uploading-images)
+- **image** - Optional image used on the news page and in listings. This is the name of image file. The file also needs to be [uploaded to *uploads/news*](Working-with-Codespaces#uploading-images)
 - **description** - Optional short summary used as preamble on the news page and in listings
 
 The main text is written in [markdown](https://www.markdownguide.org/basic-syntax/). It is only displayed on the news page itself.
@@ -27,7 +27,7 @@ This guide will teach you the principles and approaches of exposing “sequences
 
 ## Create a new news page
 
-To create a new news page run the following command from the terminal:
+To create a new news page run the following command from [the terminal](Working-with-Codespaces#running-commands):
 
 ```
 make news
@@ -66,6 +66,8 @@ Main text
 
 It is possible to press ENTER on all questions when running the script. This will create a news page with default values.
 
-> **NOTE!** The script will also use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done by right-clicking on the file in the project view and then selecting *Rename...*. Also note that some characters (like :?!/\\) are not allowed in filenames but you can still have them in the meta data title.
+> **NOTE!** The script will use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done by right-clicking on the file in the project explorer and then selecting *Rename...*. Also note that some characters (like :?!/\\) are not allowed in filenames but you can still have them in the meta data title.
 
 ## Publishing changes
+
+When you're finished you need to [commit and push your changes](Working-with-Codespaces#publishing-changes) to publish them on the production site.
