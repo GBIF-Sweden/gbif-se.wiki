@@ -5,7 +5,7 @@ News pages can be found in the *_news* folder within the project. Images for new
 A news page has two parts: a section of meta data and the main text. 
 
 The meta data properties that can be specified are:
-- **title** - The page title also used in listings on the start page and news index page
+- **title** - The page title. Also used in listings on the start page and news index page
 - **date** - The publish date 
 - **image** - Optional image used on the news page and in listings. This is the name of image file. The file also needs to be [uploaded to *uploads/news*](Working-with-Codespaces#uploading-images)
 - **description** - Optional short summary used as preamble on the news page and in listings
@@ -33,7 +33,7 @@ To create a new news page run the following command from [the terminal](Working-
 make news
 ```
 
-The script will ask for some of the meta data and create a new page where you can continue to enter the main text. It is also possible to edit the meta data.
+The script will ask for some of the meta data and create a new page where you can continue to enter the description and the main text. It is also possible to edit the meta data.
 
 Running the script looks like this:
 
@@ -67,6 +67,8 @@ Main text
 It is possible to press ENTER on all questions when running the script. This will create a news page with default values.
 
 > **NOTE!** The script will use the *title* and *date* in the filename of the news page. If you later change them in the meta data section you also need to change the filename. This is done by right-clicking on the file in the project explorer and then selecting *Rename...*. Also note that some characters (like :?!/\\) are not allowed in filenames but you can still have them in the meta data title.
+
+If you don't want to specify some optional meta data property just leave it blank or remove that line from the meta data section.
 
 ## Publishing changes
 
