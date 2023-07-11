@@ -7,7 +7,7 @@ A news page has two parts: a section of meta data and the main text.
 The meta data properties that can be specified are:
 - **title** - The page title. Also used in listings on the start page and news index page
 - **date** - The publish date 
-- **image** - Optional image used on the news page and in listings. This is the name of image file. The file also needs to be [uploaded to *uploads/news*](Working-with-Codespaces#uploading-images)
+- **image** - Optional image used on the news page and in listings. This is the name of image file. The file also needs to be [uploaded to *uploads/news*](Working-with-Codespaces-to-edit-content#uploading-images)
 - **description** - Optional short summary used as preamble on the news page and in listings
 
 The main text is written in [markdown](https://www.markdownguide.org/basic-syntax/). It is only displayed on the news page itself.
@@ -27,7 +27,7 @@ This guide will teach you the principles and approaches of exposing “sequences
 
 ## Create a new news page
 
-To create a new news page run the following command from [the terminal](Working-with-Codespaces#running-commands):
+To create a new news page run the following command from [the terminal](Working-with-Codespaces-to-edit-content#running-commands):
 
 ```
 make news
@@ -72,4 +72,4 @@ If you don't want to specify some optional meta data property just leave it blan
 
 ## Publishing changes
 
-When you're finished you need to [commit and push your changes](Working-with-Codespaces#publishing-changes) to publish them on the production site.
+When you're finished you need to [commit and push your changes](Working-with-Codespaces-to-edit-content#publishing-changes) to publish them on the production site.

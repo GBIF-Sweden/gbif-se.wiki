@@ -7,7 +7,7 @@ The meta data properties that can be specified are:
 - **start_time** - The start time of the event. Specified either as date only (2023-07-08) or date and time (2023-07-08 14:00)
 - **end_time** - Optional end time of the event, same format as start time
 - **location** - Optional location of the event. Usually city and/or country
-- **image** - Optional image used on the event page. This is the name of image file. The file also needs to be [uploaded to *uploads/events*](Working-with-Codespaces#uploading-images)
+- **image** - Optional image used on the event page. This is the name of image file. The file also needs to be [uploaded to *uploads/events*](Working-with-Codespaces-to-edit-content#uploading-images)
 - **description** - Optional short summary used as preamble on the event page and in listings
 
 The main text is written in [markdown](https://www.markdownguide.org/basic-syntax/). It is only displayed on the event page itself.
@@ -29,7 +29,7 @@ The 15th meeting of the GBIF Europe and Central Asia nodes is hosted by the GBIF
 
 ## Create a new event page
 
-To create a new event page run the following command from [the terminal](Working-with-Codespaces#running-commands):
+To create a new event page run the following command from [the terminal](Working-with-Codespaces-to-edit-content#running-commands):
 
 ```
 make event
@@ -78,4 +78,4 @@ If you don't want to specify some optional meta data property just leave it blan
 
 ## Publishing changes
 
-When you're finished you need to [commit and push your changes](Working-with-Codespaces#publishing-changes) to publish them on the production site.
+When you're finished you need to [commit and push your changes](Working-with-Codespaces-to-edit-content#publishing-changes) to publish them on the production site.

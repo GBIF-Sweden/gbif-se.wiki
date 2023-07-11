@@ -1,4 +1,4 @@
-- [Working with Codespaces](Working-with-Codespaces)
+- [Working with Codespaces to edit content](Working-with-Codespaces-to-edit-content)
 - [Creating and editing news](Creating-and-editing-news)
 - [Creating and editing events](Creating-and-editing-events)
 - [Editing other pages](Editing-other-pages)

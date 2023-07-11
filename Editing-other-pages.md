@@ -12,4 +12,4 @@ The following pages have data files that can be edited:
 
 ## Publishing changes
 
-When you're finished you need to [commit and push your changes](Working-with-Codespaces#publishing-changes) to publish them on the production site.
+When you're finished you need to [commit and push your changes](Working-with-Codespaces-to-edit-content#publishing-changes) to publish them on the production site.
